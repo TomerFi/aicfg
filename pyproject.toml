@@ -28,8 +28,8 @@ testpaths = ["tests"]
 
 [dependency-groups]
 dev = [
-    "prek==0.5.11",
+    "prek==0.5.12",
     "pytest==9.2.0",
     "ruff==0.17.6",
-    "ty==0.0.108",
+    "ty==0.0.114",
 ]
